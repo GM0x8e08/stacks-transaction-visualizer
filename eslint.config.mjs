@@ -20,6 +20,27 @@ const eslintConfig = [
       "next-env.d.ts",
     ],
   },
+  {
+    rules: {
+      // Transaction parsing specific rules
+      "@typescript-eslint/no-explicit-any": "warn",
+      "@typescript-eslint/no-unused-vars": ["error", { "argsIgnorePattern": "^_" }],
+      
+      // Stacks development specific rules
+      "prefer-const": "error",
+      "no-var": "error",
+      "no-console": ["warn", { "allow": ["warn", "error"] }],
+      
+      // React Flow and visualization specific rules
+      "react-hooks/exhaustive-deps": "warn",
+      "react/no-unescaped-entities": "off",
+      
+      // General code quality rules
+      "prefer-template": "error",
+      "object-shorthand": "error",
+      "prefer-destructuring": ["error", { "object": true, "array": false }],
+    },
+  },
 ];
 
 export default eslintConfig;
